@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Anime and movie recommendations, with ratings and language information.">
+  <title>Page &amp; Play — Find your next watch</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="Website_style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Page and Play home">
+      <span class="brand-mark">P<span>&amp;</span>P</span>
+      <span>PAGE <b>&amp;</b> PLAY</span>
+    </a>
+
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#anime">Anime</a>
+      <a href="#movies">Movies</a>
+      <a href="#moods">Browse by mood</a>
+    </nav>
+
+    <a class="header-cta" href="#recommendations">
+      Find a watch <span aria-hidden="true">↗</span>
+    </a>
+  </header>
+
+  <main id="home">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-orbit orbit-one"></div>
+      <div class="hero-orbit orbit-two"></div>
+
+      <div class="hero-copy">
+        <p class="eyebrow">
+          <span class="eyebrow-dot"></span>
+          YOUR NEXT WATCH STARTS HERE
+        </p>
+
+        <h1 id="hero-title">
+          Stories worth<br>
+          <em>staying up for.</em>
+        </h1>
+
+        <p class="hero-description">
+          Anime worlds, movie nights, and the little details that help you choose.
+          Find a story that fits your mood.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#recommendations">
+            Explore recommendations <span aria-hidden="true">→</span>
+          </a>
+          <a class="text-link" href="#moods">
+            Pick a mood <span aria-hidden="true">↘</span>
+          </a>
+        </div>
+
+        <div class="hero-proof">
+          <div class="avatar-stack">
+            <span>ア</span>
+            <span>✦</span>
+            <span>▶</span>
+          </div>
+          <span>
+            Good picks for your next<br>
+            <b>movie or anime night</b>
+          </span>
+        </div>
+      </div>
+
+      <div class="hero-art" aria-label="Featured anime and movie posters">
+        <div class="hero-glow"></div>
+
+        <div class="hero-card hero-card-back">
+          <img
+            src="https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg"
+            alt="Spirited Away poster">
+        </div>
+
+        <div class="hero-card hero-card-front">
+          <img
+            src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+            alt="Interstellar poster">
+          <span class="poster-tag">EDITOR'S PICK</span>
+        </div>
+
+        <div class="floating-note">
+          <span class="note-star">✦</span>
+          <span>
+            <b>Tonight's pick</b>
+            <small>Big story. Bigger feelings.</small>
+          </span>
+        </div>
+
+        <div class="art-caption">
+          <span>01 / FEATURED</span>
+          <span>ANIME · SCI-FI · DRAMA</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-stats" aria-label="Site highlights">
+      <div>
+        <strong>01</strong>
+        <span>One good pick<br>can change your night</span>
+      </div>
+      <div>
+        <strong>02</strong>
+        <span>Anime + movies<br>in one place</span>
+      </div>
+      <div>
+        <strong>★</strong>
+        <span>Ratings and languages<br>at a glance</span>
+      </div>
+      <a href="#recommendations">
+        See all picks <span aria-hidden="true">↗</span>
+      </a>
+    </section>
+
+    <section class="content-section" id="recommendations">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A FEW PLACES TO START</p>
+          <h2>Picked for your <em>watchlist.</em></h2>
+        </div>
+        <p class="section-intro">
+          A handpicked mix of animation and cinema. Save a title for later
+          or start with what fits your mood.
+        </p>
+      </div>
+
+      <div class="filter-row" id="moods" aria-label="Browse by mood">
+        <span class="filter-label">I'M IN THE MOOD FOR</span>
+        <a class="mood-chip selected" href="#anime">Anything good <span>✦</span></a>
+        <a class="mood-chip" href="#anime">A little magic</a>
+        <a class="mood-chip" href="#movies">Big adventure</a>
+        <a class="mood-chip" href="#movies">A plot twist</a>
+        <a class="mood-chip" href="#anime">All the feels</a>
+      </div>
+
+      <section class="pick-group" id="anime" aria-labelledby="anime-title">
+        <div class="group-heading">
+          <div>
+            <span class="group-icon anime-icon">あ</span>
+            <div>
+              <p class="eyebrow">ANIMATION WITH A POINT OF VIEW</p>
+              <h3 id="anime-title">
+                Anime picks <span class="count">06 TITLES</span>
+              </h3>
+            </div>
+          </div>
+          <a class="view-all" href="#anime">Explore anime <span>→</span></a>
+        </div>
+
+        <div class="poster-grid">
+          <article class="title-card">
+            <a class="poster poster-sky" href="#anime" aria-label="Your Name details">
+              <img src="https://image.tmdb.org/t/p/w500/8Gvqa6zfwXU0fuDNOQWdh7Zp6l6.jpg" alt="Your Name poster" loading="lazy">
+              <span class="poster-type">ANIME FILM</span>
+              <span class="poster-hover">View pick <b>↗</b></span>
+            </a>
+            <div class="card-meta">
+              <div>
+                <h4>Your Name.</h4>
+                <p>Romance · Fantasy · 2016</p>
+              </div>
+              <span class="rating">★ 8.4</span>
+            </div>
+            <p class="language"><span>LANGUAGE</span> Japanese · English dub</p>
+          </article>
+
+          <article class="title-card">
+            <a class="poster poster-night" href="#anime" aria-label="Spirited Away details">
+              <img src="https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg" alt="Spirited Away poster" loading="lazy">
+              <span class="poster-type">ANIME FILM</span>
+              <span class="poster-hover">View pick <b>↗</b></span>
+            </a>
+            <div class="card-meta">
+              <div>
+                <h4>Spirited Away</h4>
+                <p>Fantasy · Adventure · 2001</p>
+              </div>
+              <span class="rating">★ 8.6</span>
+            </div>
+            <p class="language"><span>LANGUAGE</span> Japanese · English dub</p>
+          </article>
+
+          <article class="title-card">
+            <a class="poster poster-fire" href="#anime" aria-label="Demon Slayer: Mugen Train details">
+              <img src="https://image.tmdb.org/t/p/w500/h8Rb9gBr48ODIwYUttZNYeMWeUU.jpg" alt="Demon Slayer: Mugen Train poster" loading="lazy">
+              <span class="poster-type">ANIME FILM</span>
+              <span class="poster-hover">View pick <b>↗</b></span>
+            </a>
+            <div class="card-meta">
+              <div>
+                <h4>Mugen Train</h4>
+                <p>Action · Fantasy · 2020</p>
+              </div>
+              <span class="rating">★ 8.2</span>
+            </div>
+            <p class="language"><span>LANGUAGE</span> Japanese · English dub</p>
+          </article>
+
+          <article class="title-card">
+            <a class="poster poster-rain" href="#anime" aria-label="Weathering with You details">
+              <img src="https://image.tmdb.org/t/p/w500/qgrk7r1fV4IjuoeiGS5HOhXNdLJ.jpg" alt="Weathering with You poster" loading="lazy">
+              <span class="poster-type">ANIME FILM</span>
+              <span class="poster-hover">View pick <b>↗</b></span>
+            </a>
+            <div class="card-meta">
+              <div>
+                <h4>Weathering with You</h4>
+                <p>Romance · Fantasy · 2019</p>
+              </div>
+              <span class="rating">★ 7.5</span>
+            </div>
+            <p class="language"><span>LANGUAGE</span> Japanese · English dub</p>
+          </article>
+
+          <article class="title-card">
+            <a class="poster poster-red" href="#anime" aria-label="Jujutsu Kaisen 0 details">
+              <img src="https://image.tmdb.org/t/p/w500/3pTwMUEavTzVOh6yLN0aEwR7uSy.jpg" alt="Jujutsu Kaisen 0 poster" loading="lazy">
+              <span class="poster-type">ANIME FILM</span>
+              <span class="poster-hover">View pick <b>↗</b></span>
+            </a>
+            <div class="card-meta">
+              <div>
+                <h4>Jujutsu Kaisen 0</h4>
+                <p>Action · Supernatural · 2021</p>
+              </div>
+              <span class="rating">★ 7.8</span>
+            </div>
+            <p class="language"><span>LANGUAGE</span> Japanese · English dub</p>
+          </article>
+
+          <article class="title-card">
+            <a class="poster poster-blue" href="#anime" aria-label="A Silent Voice details">
+              <img src="https://image.tmdb.org/t/p/w500/tuFaWiqX0TXoWu7DGNcmX3UW7sT.jpg" alt="A Silent Voice poster" loading="lazy">
+              <span class="poster-type">ANIME FILM</span>
+              <span class="poster-hover">View pick <b>↗</b></span>
+            </a>
+            <div class="card-meta">
+              <div>
+                <h4>A Silent Voice</h4>
+                <p>Drama · Coming of age · 2016</p>
+              </div>
+              <span class="rating">★ 8.1</span>
+            </div>
+            <p class="language"><span>LANGUAGE</span> Japanese · English dub</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="pick-group movie-group" id="movies" aria-labelledby="movies-title">
+        <div class="group-heading">
+          <div>
+            <span class="group-icon movie-icon">▶</span>
+            <div>
+              <p class="eyebrow">THE BIG-SCREEN KIND OF MAGIC</p>
+              <h3 id="movies-title">
+                Movie picks <span class="count">04 TITLES</span>
+              </h3>
+            </div>
+          </div>
+          <a class="view-all" href="#movies">Explore movies <span>→</span></a>
+        </div>
+
+        <div class="poster-grid movie-grid">
+          <article class="title-card">
+            <a class="poster poster-space" href="#movies" aria-label="Interstellar details">
+              <img src="https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg" alt="Interstellar poster" loading="lazy">
+              <span class="poster-type">MOVIE</span>
+              <span class="poster-hover">View pick <b>↗</b></span>
+            </a>
+            <div class="card-meta">
+              <div>
+                <h4>Interstellar</h4>
+                <p>Sci-fi · Adventure · 2014</p>
+              </div>
+              <span class="rating">★ 8.7</span>
+            </div>
+            <p class="language"><span>LANGUAGE</span> English · Hindi dub</p>
+          </article>
+
+          <article class="title-card">
+            <a class="poster poster-heist" href="#movies" aria-label="Inception details">
+              <img src="https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg" alt="Inception poster" loading="lazy">
+              <span class="poster-type">MOVIE</span>
+              <span class="poster-hover">View pick <b>↗</b></span>
+            </a>
+            <div class="card-meta">
+              <div>
+                <h4>Inception</h4>
+                <p>Sci-fi · Mystery · 2010</p>
+              </div>
+              <span class="rating">★ 8.8</span>
+            </div>
+            <p class="language"><span>LANGUAGE</span> English · Hindi dub</p>
+          </article>
+
+          <article class="title-card">
+            <a class="poster poster-city" href="#movies" aria-label="The Dark Knight details">
+              <img src="https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg" alt="The Dark Knight poster" loading="lazy">
+              <span class="poster-type">MOVIE</span>
+              <span class="poster-hover">View pick <b>↗</b></span>
+            </a>
+            <div class="card-meta">
+              <div>
+                <h4>The Dark Knight</h4>
+                <p>Action · Crime · 2008</p>
+              </div>
+              <span class="rating">★ 9.0</span>
+            </div>
+            <p class="language"><span>LANGUAGE</span> English · Hindi dub</p>
+          </article>
+
+          <article class="title-card">
+            <a class="poster poster-spider" href="#movies" aria-label="Spider-Man: Into the Spider-Verse details">
+              <img src="https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg" alt="Spider-Man: Into the Spider-Verse poster" loading="lazy">
+              <span class="poster-type">MOVIE</span>
+              <span class="poster-hover">View pick <b>↗</b></span>
+            </a>
+            <div class="card-meta">
+              <div>
+                <h4>Into the Spider-Verse</h4>
+                <p>Animation · Action · 2018</p>
+              </div>
+              <span class="rating">★ 8.4</span>
+            </div>
+            <p class="language"><span>LANGUAGE</span> English · Hindi dub</p>
+          </article>
+        </div>
+      </section>
+    </section>
+
+    <section class="mood-banner">
+      <div class="mood-banner-mark">✦</div>
+      <div>
+        <p class="eyebrow">NOT SURE WHAT TO PICK?</p>
+        <h2>Tell us the <em>feeling.</em></h2>
+        <p>Pick a vibe and let the story find you.</p>
+      </div>
+      <a class="button button-light" href="#moods">
+        Browse by mood <span>→</span>
+      </a>
+      <span class="banner-spark spark-one">✳</span>
+      <span class="banner-spark spark-two">✦</span>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand" href="#home">
+      <span class="brand-mark">P<span>&amp;</span>P</span>
+      <span>PAGE <b>&amp;</b> PLAY</span>
+    </a>
+    <p>For the stories you remember after the credits.</p>
+    <span class="footer-note">
+      Ratings and language listings are sample project data and may vary by region or service.
+    </span>
+    <a class="back-top" href="#home">BACK TO TOP ↑</a>
+  </footer>
+</body>
+</html>
